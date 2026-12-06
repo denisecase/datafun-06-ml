@@ -1,12 +1,12 @@
-# ============================================================
-# src/datafun/extract_subset.py
-# ============================================================
-# WHY-FILE: Create a smaller real-world CSV subset for the case study.
-# OBS: Run this after downloading the full OWID CO2 dataset into data/raw/.
-#
-# Terminal command from repo root:
-#
-# uv run python -m datafun.extract_subset
+"""src/datafun/extract_subset.py - Create a smaller real-world CSV subset for the case study.
+
+WHY-FILE: Create a smaller real-world CSV subset for the case study.
+OBS: Run this after downloading the full OWID CO2 dataset into data/raw/.
+
+Terminal command from repo root:
+
+uv run python -m datafun.extract_subset
+"""
 
 from pathlib import Path
 from typing import Final
