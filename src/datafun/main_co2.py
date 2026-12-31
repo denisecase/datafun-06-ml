@@ -61,11 +61,11 @@ import logging
 from pathlib import Path
 from typing import Final
 
-from datafun_toolkit.logger import get_logger, log_header, log_path
 import matplotlib.pyplot as plt
 from ml_vizkit import save_chart
 import numpy as np
 import pandas as pd
+from privacy_logger.logger import get_logger, log_header, log_path
 from sklearn.dummy import DummyRegressor
 from sklearn.linear_model import LinearRegression
 from sklearn.metrics import r2_score, root_mean_squared_error

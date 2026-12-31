@@ -75,6 +75,7 @@ KNOWN_PROJECTS = [
     "pro-analytics-02",
     "pro-analytics",
     "datafun-toolkit",
+    "privacy-logger",
     "datafun-streaming",
     "composable-data-core",
     "ml-vizkit",
@@ -100,7 +101,7 @@ _TOOL_COMMAND_RE = re.compile(
 # DEPENDENCY (not a leaked identity). A name inside a dependency spec is fine.
 _DEP_CONTEXT_RE = re.compile(
     r'^\s*["\']?[A-Za-z0-9_.-]*'  # optional leading name/quote
-    r"(datafun-toolkit|datafun-streaming|composable-data-core|ml-vizkit"
+    r"(datafun-toolkit|privacy-logger|datafun-streaming|composable-data-core|ml-vizkit"
     r"|se-manifest-schema|se-codeowners)"
     r'[>=<~!\s"\',\]]',  # followed by a version/spec delimiter
 )
